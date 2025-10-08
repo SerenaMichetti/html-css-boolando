@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+   font-family: sans-serif;
+}
+
+.flex-container {
+    display: flex;
+}
+
+header {
+    background-color: chocolate;
+    padding: 0 15%;
+    justify-content: space-between;
+    height: 4em;
+    align-items: center;
+}
+
+.left-container,
+.center-container,
+.right-container {
+    flex-grow: 1;
+    color: white;
+}
+.left-container{
+    justify-content: flex-start;   
+}
+.center-container{
+    justify-content: center;
+    height: 2em;
+    width: 2em;
+}
+.woman, .man, .children{
+    padding:1em 1em
+}
+.right-container{
+    justify-content: flex-end;
+}
+i{
+    padding:0 .5em
+}
