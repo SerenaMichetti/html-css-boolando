@@ -57,6 +57,7 @@ main {
 .card-container {
     flex-direction: column;
     width: 30%;
+    position: relative;
 }
 
 .discount-price,
@@ -67,6 +68,75 @@ main {
 .discount-price {
     color: red;
 }
-.normal-price{
+
+.normal-price {
     text-decoration: line-through;
+}
+
+.like {
+    position: absolute;
+    left: 90%;
+    top: 2%;
+    background-color: white;
+    padding: .5em .5em;
+}
+
+.like:hover {
+    color: red;
+}
+
+.discount-bubble {
+    position: absolute;
+    top: 80%;
+    background-color: red;
+    font-size: x-small;
+    height: 1.5em;
+    width: 3em;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+.eco {
+    position: absolute;
+    top: 80%;
+    left: 32px;
+    background-color: green;
+    font-size: x-small;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    width: 7em;
+    height: 1.5em;
+}
+
+.single {
+    left: 0
+}
+
+footer {
+    background-color: black;
+    height: 5em;
+    color: white;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.info,
+.social {
+    flex-direction: column;
+}
+
+.name,
+.policy {
+    flex-grow: 1;
+}
+.policy{
+    padding-right: 5em;
+}
+.name, .link{
+    padding-bottom: 1em;
+}
+.privacy{
+    padding:0 1em;
 }
